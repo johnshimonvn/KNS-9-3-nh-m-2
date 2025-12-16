@@ -1,0 +1,33 @@
+body{
+  background-color: #d1f1f1;
+}
+h1{
+    color:#031d73;
+    font-size: 60px
+}
+h3{
+    color:#03144d
+}
+h2{
+    color:#03144d;
+    font-size:40px
+    
+}
+body{
+    text-align: center;
+}
+.mot{
+    font-size: 50px;
+    color:#03144d
+}
+.a{
+    text-align: centet;
+    font-size: 40px
+}
+.b{
+    text-align: left;
+    font-size:50px
+}
+.hai{
+    text-align: rightcenter
+}
